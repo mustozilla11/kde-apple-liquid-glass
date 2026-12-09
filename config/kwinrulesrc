@@ -1,0 +1,13 @@
+[1]
+Description=Apple Liquid Glass - Sistem Uygulamaları
+opacityactive=82
+opacityactiverule=2
+opacityinactive=76
+opacityinactiverule=2
+types=1
+wmclass=^(org\\.kde\\.)?(systemsettings|kate|kwrite|discover|ark|okular|gwenview|kcalc|spectacle|kinfocenter)$
+wmclasscomplete=false
+wmclassmatch=3
+
+[General]
+Order=1

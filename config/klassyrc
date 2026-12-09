@@ -1,0 +1,17 @@
+[Common]
+CornerRadius=14
+ShadowSize=ShadowVeryLarge
+ShadowStrength=60
+
+[Global]
+LookAndFeelSet=Carl
+
+[Windeco]
+ActiveTitlebarOpacity=70
+InactiveTitlebarOpacity=78
+ThinWindowOutlineThickness=1
+TitlebarBottomMargin=5
+TitlebarTopMargin=5
+WindowCornerRadius=14
+WindowOutlineStyleActive=WindowOutlineContrast
+WindowOutlineStyleInactive=WindowOutlineContrast
